@@ -1,20 +1,18 @@
-# YouTube 频道状态（de wang @dewang-w4t，0 订阅，冷启动）
+# YouTube 频道状态（de wang @dewang-w4t，0 订阅冷启动）
 
-更新：2026-12-27。用户要求先暂停制作，等后续指示再恢复。未上传、未发布任何内容。
+更新：2026-12-27 21:27 CST 静默轮次。目标：涨粉。方向按 RESEARCH_V2.md（Only in Japan 冷知识 Shorts），排除代码骨骼动画与游戏录屏挑战。字幕：欧美版只英语、日本版只日语，单帧单语言。
 
-## 已定方向（用户授权自主决定、试错，目标涨粉）
+## 当前发布状态（API 实查）
+- OAuth 已完成（token.json scopes: youtube.readonly + youtube.upload），无需登录介入。
+- V2 首批 10 条已私密上传并定时公开，处理状态 succeeded，全部过检（prepublish_check 无 FAIL，目视抽帧确认：单语言字幕、无黑帧、画面清晰）。
+- 已公开：01_vending.ja（IaT1vjd9ihQ）2026-12-27T10:00Z 公开，播放 7，订阅 0。
+- 待公开（private + publishAt）：01_vending.en 2026-12-28T00:00Z；02_cat.ja 2026-12-28T10:00Z；02_cat.en 2026-12-29T00:00Z；03_snow.ja 2026-12-29T10:00Z；03_snow.en 2026-12-30T00:00Z；04_karaoke.ja 2026-12-30T10:00Z；04_karaoke.en 2026-12-31T00:00Z；05_tower.ja 2026-12-31T10:00Z；05_tower.en 2027-01-01T00:00Z。
+- 自定义封面接口 403（频道尚无权限），PNG 在 thumbnails/v2/，取得权限后补设；不阻塞发布。
 
-- 弃用代码骨骼动画（用户认为难看、浪费时间）。旧测试片 `/workspace/youtube-ops/output/skeleton-test.mp4` 不再沿用，仅留存未删。
-- 改用已有的竖屏教育小游戏实机录屏做 YouTube Shorts：素材在 `/workspace/xingya-academy/games/`（mole/frog/pacman/zuma/snake 等 12 款，纯静态 HTML，540×960 竖屏可直接录制），GitHub 仓库 `wangde2021-collab/xingya-academy`、`douyin-xiaozhan`。
-- 选题打法（Shorts 冷启动）：15–30 秒挑战型短片，前 3 秒给钩子（如“Can you beat level 1?”），争取高完播与重播；题材一致便于算法定位受众。抖音素材可用本地 yt-dlp（2026.12.12，支持 Douyin）下载，GitHub connector 已启用。
-- 语言：标题/简介/字幕/封面文案以英文和日文为主，中文为次要辅助（用户认为中文受众太小）。
+## 本轮动作
+- 核验 10 条状态与频道订阅（0）；目视 01 双版开头/中段/结尾帧通过。
+- 新增只读核查脚本 scripts/check_run_status.py；requirements 补 google-api-python-client、google-auth。
+- 无新增上传：首批数据未满 14 天，不灌水；下一轮先查已公开播放/完播再决定是否扩胜出题材。
 
-## 当前停点
-
-- 已完成：竞品/算法调研；用 Playwright + 系统 Chromium 探录 5 款游戏（mole、frog、pacman、zuma、snake）的开始页与点击后画面，截图在 `/workspace/youtube-ops/raw/probe_*.png`，探录 webm 在 `/workspace/youtube-ops/raw/probe/`，脚本 `/workspace/youtube-ops/scripts/probe_games.py`。
-- 探录发现：点击后停留在开始页（需点底部开始按钮才进玩法），正式录制前需处理“开始”点击；游戏画面中文 UI 为主，英文/日文文案需靠后期字幕与标题补（或后续做英日版游戏页）。
-- 未开始：正式样片录制、剪辑、配音、封面、上传。本地静态服务器已停。
-
-## 待用户指示
-
-- 恢复制作时先做哪款游戏的样片、是否需要英日双语字幕版、是否登录 YouTube 上传（登录/验证码等由用户本人完成）。
+## 下轮判定
+按 RESEARCH_V2：发布满 14 天回看播放、平均观看、订阅转化排序；胜出题材扩 5 条，落败换钩子。未过检不上传。
