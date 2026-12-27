@@ -1,7 +1,7 @@
 # 首批上传清单 V2 — Only in Japan 冷知识 Shorts
 
 频道：de wang（@dewang-w4t）。全部 18.0 秒、1080×1920、单语言字幕、已过发布前自检（--confirm-visual，退出码 0）。
-素材：AI 生成原创图（assets/v2_raw/）+ edge-tts 配音，无第三方搬运。OAuth 令牌未取得前不上传（见文末）。
+素材：AI 生成原创图（assets/v2_raw/）+ edge-tts 配音，无第三方搬运。OAuth 授权已完成；10 条已私密上传并按文末时段定时公开，逐条结果见 `UPLOAD_RESULTS_V2.md`。
 
 ## 英文版（欧美受众）
 
@@ -25,8 +25,8 @@
 
 ## 发布顺序建议
 
-英 5 条与日 5 条错开：英文版欧美晚间发，日语版日本晚间发，每日 1–2 条。14 天后按播放/完播/订阅转化判定胜出题材，胜出系列追加 5 条。
+英 5 条与日 5 条错开：英语版按美国东部时间 19:00、日语版按日本时间 19:00，于 2026-12-27 至 2026-12-31 每日各 1 条定时公开。14 天后按播放/完播/订阅转化判定胜出题材，胜出系列追加 5 条。
 
-## 上传阻塞（OAuth）
+## 上传状态（OAuth 已完成）
 
-YouTube Data API v3 已启用，桌面 OAuth 客户端在 client_secret.json（测试模式，wangde2021@gmail.com 已加测试用户），但尚未完成授权同意、没有 token.json。API key 单独不能上传。需用户本人完成一次授权：打开授权链接 → 登录 wangde2021@gmail.com → 点同意。完成后把 token 放到 /workspace/youtube-ops/token.json，我即可用 API 批量上传并回填链接。未授权前不假装已上传。
+YouTube Data API v3 已启用，用户已完成一次性 OAuth 授权，令牌保存在本地 `token.json`（已加入 Git 忽略，不进仓库）；API 返回频道为 de wang（@dewang-w4t）。10 条视频均已私密上传并设置 `publishAt`，处理状态均为 `succeeded`。清单未指定分类，本批按教育类（27）上传。自定义封面接口返回权限不足（403 forbidden），因此视频目前使用平台自动封面；对应 PNG 已保留在 `thumbnails/v2/`，频道开通自定义封面权限后可补设。完整链接与状态见 `UPLOAD_RESULTS_V2.md`。

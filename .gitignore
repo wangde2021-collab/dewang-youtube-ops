@@ -1,6 +1,9 @@
 .env
 client_secret.json
+client_secret_web.json
 token*.json
+oauth_state*.json
+output/v2/OAUTH_URL.txt
 output/v2_tmp/
 output/review/
 raw/frames_skel/
