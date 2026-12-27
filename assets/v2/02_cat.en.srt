@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:02,500
+This cat runs a train station
+
+2
+00:00:02,500 --> 00:00:06,000
+Her name is Nitama, station master
+
+3
+00:00:06,000 --> 00:00:10,000
+She greets every passenger
+
+4
+00:00:10,000 --> 00:00:14,000
+And she got promoted TWICE
+
+5
+00:00:14,000 --> 00:00:17,500
+Only in Japan. Follow for more.

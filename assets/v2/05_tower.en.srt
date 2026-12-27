@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:02,500
+Taller than the Eiffel Tower?
+
+2
+00:00:02,500 --> 00:00:06,000
+Tokyo Tower: 333 meters high
+
+3
+00:00:06,000 --> 00:00:10,000
+Inspired by Paris...
+
+4
+00:00:10,000 --> 00:00:14,500
+But built 9 meters taller
+
+5
+00:00:14,500 --> 00:00:18,500
+Only in Japan. Follow for more.

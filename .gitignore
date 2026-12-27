@@ -1,0 +1,8 @@
+.env
+client_secret.json
+token*.json
+output/v2_tmp/
+output/review/
+raw/frames_skel/
+__pycache__/
+*.pyc

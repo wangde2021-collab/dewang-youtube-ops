@@ -1,0 +1,14 @@
+edge-tts==7.4.3
+ImageIO==2.39.0
+imageio-ffmpeg==0.8.2
+moviepy==2.2.1
+numpy==2.5.3
+openai==3.69.1
+opencv-python-headless==5.1.0.95
+pillow==11.3.0
+playwright==1.62.0
+proglog==0.1.12
+python-dotenv==1.2.4
+requests==2.34.2
+tqdm==4.70.1
+yt-dlp==2026.12.12

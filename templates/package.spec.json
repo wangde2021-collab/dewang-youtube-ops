@@ -1,0 +1,57 @@
+{
+  "purpose": "High-quality Shorts packaging template. Copy per video, fill values, render, then run scripts/prepublish_check.py. Source recordings are 540x960; master at 1080x1920 with lanczos upscale (no nearest-neighbour, no stretching).",
+  "canvas": { "width": 1080, "height": 1920, "fps": 30, "aspect": "9:16" },
+  "video": {
+    "codec": "libx264",
+    "pix_fmt": "yuv420p",
+    "crf": 18,
+    "preset": "slow",
+    "upscale_filter": "scale=1080:1920:flags=lanczos"
+  },
+  "audio": {
+    "codec": "aac",
+    "target_lufs": -14,
+    "true_peak_db": -1.0,
+    "filter": "loudnorm=I=-14:TP=-1:LRA=11"
+  },
+  "structure": {
+    "hook_seconds": 3,
+    "hook_example_en": "Can you beat Level 1?",
+    "hook_example_ja": "レベル1に挑戦！",
+    "fade_in_sec": 0.25,
+    "fade_out_sec": 0.25,
+    "target_duration_sec": [15, 30],
+    "end_cta_sec": 2
+  },
+  "subtitles": {
+    "rule": "ONE language per frame. Never show two languages at the same time.",
+    "audience_versions": {
+      "en": "Europe/US version: English subtitles ONLY (scripts/package_video.py --lang en --subs <clip>.en.srt)",
+      "ja": "Japan version: Japanese subtitles ONLY (scripts/package_video.py --lang ja --subs <clip>.ja.srt)"
+    },
+    "versions": "Render separate single-language versions; each render burns in exactly one language. Optional zh version only as its own separate render.",
+    "primary_languages": ["en", "ja"],
+    "secondary_language": "zh (separate version only, never mixed on screen)",
+    "font_jp_bold": "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc (index 0)",
+    "font_sc_bold": "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc (index 2)",
+    "font_en_bold": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "safe_area_px_at_1080x1920": {
+      "top_min": 120,
+      "bottom_min": 340,
+      "right_min": 140,
+      "note": "Keep essential text/gameplay out of Shorts UI overlay zones (bottom title area, right action rail)."
+    },
+    "max_chars_per_line": 34
+  },
+  "thumbnail": {
+    "note": "Pick the clearest gameplay frame (not black/frozen), large subject, <=6 words EN + short JA line, readable at small size. Check final spec at upload time."
+  },
+  "forbidden": [
+    "code skeleton animation (deprecated by user)",
+    "bilingual subtitles on the same frame (two languages at once)",
+    "nearest-neighbour upscale, aspect stretching, black bars padding",
+    "machine-translated subtitles without proofread",
+    "uncleared watermarks, third-party logos, unlicensed music"
+  ],
+  "gate": "python3 scripts/prepublish_check.py <master.mp4> --subs <subs.srt> --expect-lang en|ja --thumb <thumb.png> (then --confirm-visual after viewing frames)"
+}
