@@ -11,7 +11,7 @@
     ],
     "video_path": "/workspace/youtube-ops/output/v4/11_baggage.ja.mp4",
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v4/11_baggage.ja.png",
-    "publish_at_utc": "2026-12-29T10:00:00Z",
+    "publish_at_utc": "2027-01-02T10:00:00Z",
     "requested_privacy": "private",
     "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
   },
@@ -28,7 +28,7 @@
     ],
     "video_path": "/workspace/youtube-ops/output/v4/11_baggage.en.mp4",
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v4/11_baggage.en.png",
-    "publish_at_utc": "2026-12-29T23:00:00Z",
+    "publish_at_utc": "2027-01-02T23:00:00Z",
     "requested_privacy": "private",
     "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
   },
@@ -44,7 +44,7 @@
     ],
     "video_path": "/workspace/youtube-ops/output/v4/12_sushi.ja.mp4",
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v4/12_sushi.ja.png",
-    "publish_at_utc": "2026-12-30T10:00:00Z",
+    "publish_at_utc": "2027-01-03T10:00:00Z",
     "requested_privacy": "private",
     "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
   },
@@ -61,7 +61,7 @@
     ],
     "video_path": "/workspace/youtube-ops/output/v4/12_sushi.en.mp4",
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v4/12_sushi.en.png",
-    "publish_at_utc": "2026-12-30T23:00:00Z",
+    "publish_at_utc": "2027-01-03T23:00:00Z",
     "requested_privacy": "private",
     "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
   }

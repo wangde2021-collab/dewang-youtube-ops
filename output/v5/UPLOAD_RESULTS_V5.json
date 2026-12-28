@@ -1,0 +1,35 @@
+{
+  "13_shinkansen2.ja.mp4": {
+    "file": "13_shinkansen2.ja.mp4",
+    "lang": "ja",
+    "title": "新幹線は遅れない？！🚅",
+    "desc": "新幹線はほとんど遅れません。平均の遅延は1分未満。何百万人の利用者でも時間通りです。フォローしてね。#Shorts",
+    "tags": [
+      "新幹線",
+      "遅延",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v5/13_shinkansen2.ja.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v5/13_shinkansen2.ja.png",
+    "publish_at_utc": "2027-01-04T10:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  },
+  "13_shinkansen2.en.mp4": {
+    "file": "13_shinkansen2.en.mp4",
+    "lang": "en",
+    "title": "Japan's trains are NEVER late?! 🚅",
+    "desc": "Average delay under one minute. Millions of passengers. Still on time. Only in Japan. Follow for more. #Shorts",
+    "tags": [
+      "shinkansen",
+      "punctual",
+      "japan facts",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v5/13_shinkansen2.en.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v5/13_shinkansen2.en.png",
+    "publish_at_utc": "2027-01-04T23:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  }
+}

@@ -15,7 +15,7 @@ V4=[
  dict(file='12_sushi.ja.mp4', lang='ja', title="寿司がベルトで流れてくる？！🍣", desc="日本では寿司がベルトに乗って流れてきます。好きな皿を選んで食べる。会計は皿の数です。フォローしてね。#Shorts", tags=['回転寿司','寿司','shorts']),
  dict(file='12_sushi.en.mp4', lang='en', title="Sushi on a conveyor belt?! Japan 🍣", desc="Pick a plate. Eat it. Your bill counts the plates. Simple genius. Only in Japan. Follow for more. #Shorts", tags=['conveyor sushi','japan food','japan facts','shorts']),
 ]
-SCHED={'11_baggage.ja.mp4':'2026-12-29T10:00:00Z','11_baggage.en.mp4':'2026-12-29T23:00:00Z','12_sushi.ja.mp4':'2026-12-30T10:00:00Z','12_sushi.en.mp4':'2026-12-30T23:00:00Z'}
+SCHED={'11_baggage.ja.mp4':'2027-01-02T10:00:00Z','11_baggage.en.mp4':'2027-01-02T23:00:00Z','12_sushi.ja.mp4':'2027-01-03T10:00:00Z','12_sushi.en.mp4':'2027-01-03T23:00:00Z'}
 def main():
     import requests
     from requests.adapters import HTTPAdapter

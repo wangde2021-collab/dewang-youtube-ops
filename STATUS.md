@@ -1,6 +1,6 @@
 # YouTube 频道状态（de wang @dewang-w4t，0 订阅冷启动）
 
-更新：2026-12-29 01:26 CST。订阅仍 0。API 实查（17:26Z）：已公开 4 条共 126 播放——06_shinkansen.ja 84 播放/3 赞（强领先）、01_vending.ja 33/1、01_vending.en 9、02_cat.ja 0；其余 16 条 private 定时中。V4 补传仍被 uploadLimitExceeded 拒绝（限额未重置），成片已过检保留待传。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。
+更新：2026-12-29 03:26 CST。订阅仍 0。API 实查（19:26Z）：已公开 4 条共 128 播放——06_shinkansen.ja 84/3（强领先）、01_vending.ja 33/1、01_vending.en 11、02_cat.ja 0；其余 16 条 private 定时中。V4+V5 共 6 条已过检待传，uploadLimitExceeded 持续（新号每日上限，未重置前下轮重试）。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。
 
 ## V4 本轮（已过检，未上传：平台上传限额）
 
@@ -9,7 +9,7 @@
 - 上传：scripts/upload_v4_batch.py 四条均被平台拒绝 `uploadLimitExceeded`（未达每日上传上限），无 video_id、未发布。台账 output/v4/UPLOAD_RESULTS_V4.json。成片保留 output/v4/*.mp4，下轮（次日限额重置后）直接重跑该脚本上传，排期顺延至 V3 之后：11_jp 2026-12-29T10:00Z、11_en 12-29T23:00Z、12_jp 12-30T10:00Z、12_en 12-30T23:00Z（若已过期，上传脚本按过去时间处理则需改到未来档位再传）。
 - 封面：自定义封面 API 仍 403（频道无权限），PNG 已存 thumbnails/v4/，不阻塞。
 
-## 当前发布状态(API 实查 2026-12-28T17:26Z)
+## 当前发布状态(API 实查 2026-12-28T19:26Z)
 
 - 订阅 0；OAuth 正常（readonly+upload），无需登录介入。
 - 已公开（4）：aiNC8MRnrHs 06_shinkansen.ja 84/3赞；IaT1vjd9ihQ 01_vending.ja 33/1；Fzz929TUZ18 01_vending.en 9；Tpg22kQW3ZU 02_cat.ja 0。
@@ -18,6 +18,6 @@
 
 ## 下轮判定（按天滚动，不等 14 天）
 
-- 先重跑 scripts/upload_v4_batch.py 补传 V4（限额重置后）；失败则记录原因次日再试，不假装已上传。
+- 先重跑 scripts/upload_v4_batch.py 与 scripts/upload_v5_batch.py（限额重置后，排期已顺延：V4 2027-01-02/03、V5 2027-01-04）；失败则记录原因次日再试，不假装已上传。V5 为新干线强题材续集（平均延误<1分钟），已过检 exit 0 并目视确认。
 - 每天查公开条播放排序：强题材（新干线日语当前领先）续做同题材并前移；连续 2 天 0 播放题材降权/换钩子。02_cat.ja 公开首日 0 播放，观察至 12-30 再定去留。
 - 一周硬目标：至 2027-01-04 至少 +10 订阅。当前 0，未达预期时立即加批次、换钩子/题材/发布时间、砍弱留强，自主决定。
