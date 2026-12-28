@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,500
+Sushi... on a BELT?!
+
+2
+00:00:02,500 --> 00:00:06,000
+Pick a plate. Eat it. Repeat.
+
+3
+00:00:06,000 --> 00:00:10,000
+Your bill = number of plates
+
+4
+00:00:10,000 --> 00:00:14,000
+Only in Japan. Follow for more.

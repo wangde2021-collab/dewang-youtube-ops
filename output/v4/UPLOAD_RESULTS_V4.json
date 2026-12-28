@@ -1,0 +1,67 @@
+{
+  "11_baggage.ja.mp4": {
+    "file": "11_baggage.ja.mp4",
+    "lang": "ja",
+    "title": "日本の空港で荷物が消えない？！✈️",
+    "desc": "日本の空港では荷物がほとんど無くなりません。数分で届いてきれいに並んでいます。毎日新しい発見を投稿します。フォローしてね。#Shorts",
+    "tags": [
+      "日本の空港",
+      "荷物",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v4/11_baggage.ja.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v4/11_baggage.ja.png",
+    "publish_at_utc": "2026-12-29T10:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  },
+  "11_baggage.en.mp4": {
+    "file": "11_baggage.en.mp4",
+    "lang": "en",
+    "title": "Japan's airports NEVER lose your bag?! ✈️",
+    "desc": "Bags arrive in minutes. Wrapped, stacked, perfect — even after thousands of flights. Only in Japan. Follow for more. #Shorts",
+    "tags": [
+      "japan airport",
+      "baggage",
+      "japan facts",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v4/11_baggage.en.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v4/11_baggage.en.png",
+    "publish_at_utc": "2026-12-29T23:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  },
+  "12_sushi.ja.mp4": {
+    "file": "12_sushi.ja.mp4",
+    "lang": "ja",
+    "title": "寿司がベルトで流れてくる？！🍣",
+    "desc": "日本では寿司がベルトに乗って流れてきます。好きな皿を選んで食べる。会計は皿の数です。フォローしてね。#Shorts",
+    "tags": [
+      "回転寿司",
+      "寿司",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v4/12_sushi.ja.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v4/12_sushi.ja.png",
+    "publish_at_utc": "2026-12-30T10:00:00Z",
+    "requested_privacy": "private"
+  },
+  "12_sushi.en.mp4": {
+    "file": "12_sushi.en.mp4",
+    "lang": "en",
+    "title": "Sushi on a conveyor belt?! Japan 🍣",
+    "desc": "Pick a plate. Eat it. Your bill counts the plates. Simple genius. Only in Japan. Follow for more. #Shorts",
+    "tags": [
+      "conveyor sushi",
+      "japan food",
+      "japan facts",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v4/12_sushi.en.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v4/12_sushi.en.png",
+    "publish_at_utc": "2026-12-30T23:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  }
+}
