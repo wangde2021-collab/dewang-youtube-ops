@@ -9,3 +9,7 @@ output/review/
 raw/frames_skel/
 __pycache__/
 *.pyc
+
+output/v3_tmp/
+output/logs/
+assets/v3/*.bak
