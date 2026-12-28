@@ -1,6 +1,6 @@
 # YouTube 频道状态（de wang @dewang-w4t，0 订阅冷启动）
 
-更新：2026-12-28 23:36 CST。订阅仍 0。API 实查（15:36Z）：已公开 4 条共 78 播放——06_shinkansen.ja 36 播放/1 赞、01_vending.ja 33/1、01_vending.en 9、02_cat.ja 0；其余 16 条 private 定时中（V2 至 2027-01-01T00:00Z、V3 至 2027-01-01T23:00Z）。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。
+更新：2026-12-29 01:26 CST。订阅仍 0。API 实查（17:26Z）：已公开 4 条共 126 播放——06_shinkansen.ja 84 播放/3 赞（强领先）、01_vending.ja 33/1、01_vending.en 9、02_cat.ja 0；其余 16 条 private 定时中。V4 补传仍被 uploadLimitExceeded 拒绝（限额未重置），成片已过检保留待传。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。
 
 ## V4 本轮（已过检，未上传：平台上传限额）
 
@@ -9,10 +9,10 @@
 - 上传：scripts/upload_v4_batch.py 四条均被平台拒绝 `uploadLimitExceeded`（未达每日上传上限），无 video_id、未发布。台账 output/v4/UPLOAD_RESULTS_V4.json。成片保留 output/v4/*.mp4，下轮（次日限额重置后）直接重跑该脚本上传，排期顺延至 V3 之后：11_jp 2026-12-29T10:00Z、11_en 12-29T23:00Z、12_jp 12-30T10:00Z、12_en 12-30T23:00Z（若已过期，上传脚本按过去时间处理则需改到未来档位再传）。
 - 封面：自定义封面 API 仍 403（频道无权限），PNG 已存 thumbnails/v4/，不阻塞。
 
-## 当前发布状态（API 实查 2026-12-28T15:36Z）
+## 当前发布状态(API 实查 2026-12-28T17:26Z)
 
 - 订阅 0；OAuth 正常（readonly+upload），无需登录介入。
-- 已公开（4）：aiNC8MRnrHs 06_shinkansen.ja 36/1赞；IaT1vjd9ihQ 01_vending.ja 33/1；Fzz929TUZ18 01_vending.en 9；Tpg22kQW3ZU 02_cat.ja 0。
+- 已公开（4）：aiNC8MRnrHs 06_shinkansen.ja 84/3赞；IaT1vjd9ihQ 01_vending.ja 33/1；Fzz929TUZ18 01_vending.en 9；Tpg22kQW3ZU 02_cat.ja 0。
 - 定时 private（16）：V2 cat.en 12-29T00:00Z、snow.ja 12-29T10:00Z、snow.en 12-30T00:00Z、karaoke.ja 12-30T10:00Z、karaoke.en 12-31T00:00Z、tower.ja 12-31T10:00Z、tower.en 2027-01-01T00:00Z；V3 shinkansen.en 12-28T23:00Z、capsule.ja 12-29T10:00Z、capsule.en 12-29T23:00Z、noodles.ja 12-30T10:00Z、noodles.en 12-30T23:00Z、toilet.ja 12-31T10:00Z、toilet.en 12-31T23:00Z、pokemon.ja 2027-01-01T10:00Z、pokemon.en 2027-01-01T23:00Z。台账：output/v2/UPLOAD_RESULTS_V2.json、output/v3/UPLOAD_RESULTS_V3.json。
 - V2 提前公开仍被 403 拦截（令牌无 modify 作用域），保持原排期；不为此打扰用户（除非改期成为唯一加速手段且需重新 OAuth）。
 

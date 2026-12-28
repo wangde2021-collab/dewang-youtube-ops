@@ -45,7 +45,8 @@
     "video_path": "/workspace/youtube-ops/output/v4/12_sushi.ja.mp4",
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v4/12_sushi.ja.png",
     "publish_at_utc": "2026-12-30T10:00:00Z",
-    "requested_privacy": "private"
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
   },
   "12_sushi.en.mp4": {
     "file": "12_sushi.en.mp4",
