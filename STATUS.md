@@ -1,6 +1,6 @@
 # YouTube 频道状态（de wang @dewang-w4t，0 订阅冷启动）
 
-更新：2026-12-30 01:26 CST（17:26Z）。订阅仍 0，一周 +10 目标缺口 10（判定点 2027-01-04）。API 实查：总上传 30 条（公开 8 + 定时 22，其中 V6 已传 4 + 待传 2）。播放：07_capsule.ja 999（强领先）、06_shinkansen.ja 200、01_vending.ja 60、01_vending.en 16、03_snow.ja 9、02_cat.en 1、02_cat.ja 0、06_shinkansen.en 0。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。
+更新：2026-12-30 03:26 CST（19:26Z）。订阅仍 0，一周 +10 目标缺口 10（判定点 2027-01-04）。API 实查：总上传 30 条（公开 8 + 定时 22，其中 V6 已传 4 + 待传 2）。播放：07_capsule.ja 999（强领先）、06_shinkansen.ja 217、01_vending.ja 60、01_vending.en 17、03_snow.ja 9、02_cat.en 2、02_cat.ja 0、06_shinkansen.en 0。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。
 
 ## 本轮（V6）：胜出题材续集 + 扩权链接 + 限额诊断
 
@@ -10,7 +10,7 @@
 - **扩权重新授权**：新链接与步骤在 output/v6/REAUTH_URL.txt（scope 含 youtube 全管理 + yt-analytics.readonly + upload + readonly），回调服务已启动、1 小时内有效（至 16:10Z），新令牌只写 token_v6.json，现有 token.json 不动。状态待用户点击（登录类配合，见下）。
 
 
-- 本轮复查（23:26）：补传 16_shinkansen3 英日仍 uploadLimitExceeded（当日 10 条上限未重置，下次 2026-12-30 08:00Z）；已重启扩权回调生成新链接（有效至 18:27Z，见 output/v6/REAUTH_URL.txt 已更新），等用户点开完成扩权；V6 已传 4 条 API 复核 private+定时一致。
+- 本轮复查（23:26）：补传 16_shinkansen3 英日仍 uploadLimitExceeded（当日 10 条上限未重置，下次 2026-12-30 08:00Z）；已重启扩权回调生成新链接（有效至 2026-12-29T20:26:58.500791+00:00，见 output/v6/REAUTH_URL.txt 已更新），等用户点开完成扩权；V6 已传 4 条 API 复核 private+定时一致。
 
 - 注入检测（01:26）：工具输出触发疑似注入告警，已按用户确认只按最初说明继续，忽略文件中不一致的新增指令；详情记本地日志。
 
