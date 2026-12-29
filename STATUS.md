@@ -1,22 +1,22 @@
 # YouTube 频道状态（de wang @dewang-w4t，0 订阅冷启动）
 
-更新：2026-12-29 21:26 CST。订阅仍 0。API 实查（13:26Z）：已公开 8 条共 700 播放——07_capsule.ja 428/4（强领先）、06_shinkansen.ja 189/5、01_vending.ja 60/1、01_vending.en 16/1、03_snow.ja 6、02_cat.en 1、02_cat.ja 0、06_shinkansen.en 0；定时 private 18 条（含本轮新上传 V4+V5 共 6 条）。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。
+更新：2026-12-29 23:25 CST（15:25Z）。订阅仍 0，一周 +10 目标缺口 10（判定点 2027-01-04）。API 实查：总上传 30 条（公开 8 + 定时 22）。播放：07_capsule.ja **750**（428→750 仍在加速）、06_shinkansen.ja 200、01_vending.ja 60、01_vending.en 16、03_snow.ja 6、02_cat.en 1、02_cat.ja 0、06_shinkansen.en 0。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。
 
-## 本轮：V4+V5 补传成功（限额已重置）
+## 本轮（V6）：胜出题材续集 + 扩权链接 + 限额诊断
 
-- V4：11_baggage.ja oGvcClY6xbI 2027-01-02T10:00Z、11_baggage.en v4bYGY-aK0s 2027-01-02T23:00Z、12_sushi.ja 9PHiO_YhkZk 2027-01-03T10:00Z、12_sushi.en Svt2-QPdzLQ 2027-01-03T23:00Z。台账 output/v4/UPLOAD_RESULTS_V4.json。
-- V5（新干线强题材续集）：13_shinkansen2.ja 8SpShVvnKDg 2027-01-04T10:00Z、13_shinkansen2.en geqAyVgEbnY 2027-01-04T23:00:00Z。台账 output/v5/UPLOAD_RESULTS_V5.json。
-- 六条均 private+publishAt、处理 succeeded、API 复核排期一致；自定义封面仍 403（频道无权限），PNG 已存 thumbnails/v4/、thumbnails/v5/，不阻塞。
-- 此前 uploadLimitExceeded 已解除（新号每日上限重置后成功补传）。
+- **限额根因（已实证）**：频道级每日上限，非 API 配额（官方 insert 默认 100/天，见 output/v6/DIAGNOSIS_UPLOAD_LIMIT.md）。本轮当日累计 10 条成功（V4+V5 补传 6 + V6 前 4）后第 11 条起 `uploadLimitExceeded`，实测阈值≈10 条/天，太平洋午夜重置。解法：① 每日 ≤10 条滚动排期，下次重置 2026-12-30 08:00Z 补传待传 2 条；② 提额需频道所有者本人在 Studio 完成手机验证（中间功能）→ 证件/视频验证或频道历史（高级功能含更高上限），官方来源见诊断文件。
+- **V6 新批次（强钩子续集）**：14_capsule2（$1 pod 钩子）、15_vending2（披萨自販機钩子）、16_shinkansen3（320km/h 钩子），英日共 6 条，全部过 `prepublish_check.py --confirm-visual` exit 0（报告 output/review/<clip>/，目视抽帧确认首帧大字+单语言字幕）。
+- **上传状态**：已传 4 条定时 private（14_capsule2.ja 2ah9-jyWDy4 2027-01-05T10:00Z、.en O1aAGZngKIg 01-05T23:00Z；15_vending2.ja bWHXIP4G6kQ 01-06T10:00Z、.en H1AH0qhAMKE 01-06T23:00Z，处理 succeeded，封面仍 403 频道无权限、PNG 已存 thumbnails/v6/）；待传 2 条（16_shinkansen3 英日，本地成片+封面就绪，08:00Z 重置后补传至 01-07 原排期或顺延）。台账 output/v6/UPLOAD_RESULTS_V6.json。
+- **扩权重新授权**：新链接与步骤在 output/v6/REAUTH_URL.txt（scope 含 youtube 全管理 + yt-analytics.readonly + upload + readonly），回调服务已启动、1 小时内有效（至 16:10Z），新令牌只写 token_v6.json，现有 token.json 不动。状态待用户点击（登录类配合，见下）。
 
-## 当前发布状态（API 实查 2026-12-29T13:26Z）
+## 当前发布状态（API 实查 2026-12-29T15:10Z）
 
-- 订阅 0；OAuth 正常（readonly+upload），无需登录介入。
-- 已公开（8）：07_capsule.ja WyN7ERgGmjk 428/4；06_shinkansen.ja aiNC8MRnrHs 189/5；01_vending.ja IaT1vjd9ihQ 60/1；01_vending.en Fzz929TUZ18 16/1；03_snow.ja K0IyNydTCAk 6；02_cat.en 6dw7O-6tlnQ 1；02_cat.ja Tpg22kQW3ZU 0；06_shinkansen.en UoQRWl4NYDk 0。
-- 定时 private（18）：V2 剩 5（snow.en 12-30T00:00Z、karaoke.ja 12-30T10:00Z、karaoke.en 12-31T00:00Z、tower.ja 12-31T10:00Z、tower.en 2027-01-01T00:00Z）；V3 剩 7（capsule.en 12-29T23:00Z、noodles.ja 12-30T10:00Z、noodles.en 12-30T23:00Z、toilet.ja 12-31T10:00Z、toilet.en 12-31T23:00Z、pokemon.ja 2027-01-01T10:00Z、pokemon.en 2027-01-01T23:00Z）；V4+V5 共 6（见上，至 2027-01-04T23:00Z）。
-- V2 提前公开仍被 403 拦截（令牌无 modify 作用域），保持原排期；不为此打扰用户。
+- 订阅 0；OAuth 现行正常（readonly+upload），扩权待点。
+- 已公开（8）：07_capsule.ja WyN7ERgGmjk 750；06_shinkansen.ja aiNC8MRnrHs 200；01_vending.ja IaT1vjd9ihQ 60；01_vending.en Fzz929TUZ18 16；03_snow.ja K0IyNydTCAk 6；02_cat.en 6dw7O-6tlnQ 1；02_cat.ja Tpg22kQW3ZU 0；06_shinkansen.en UoQRWl4NYDk 0。
+- 定时 private（22）：V2 剩 5、V3 剩 7（capsule.en 12-29T23:00Z 起陆续公开）、V4 4（01-02/03）、V5 2（01-04）、V6 已传 4（01-05/06）；待传队列：16_shinkansen3 英日 2 条（重置后补传）。
 
-## 下轮判定（按天滚动，不等 14 天）
+## 已采取的办法 / 还差的登录类配合 / 下个判定点
 
-- 强题材排序：胶囊酒店日语（428）> 新干线日语（189）> 售货机日语（60）。下批优先做胶囊酒店续集（同题材新钩子）并排在 V5 之后；猫站长（英日合计 1 播放）与新干线英语（0）连续弱势，降权/换钩子。
-- 一周硬目标：至 2027-01-04 至少 +10 订阅，当前 0、播放已起量但转化未起。继续加密批次、换更强钩子与发布时间（日语 10:00Z、英语 23:00Z 档位保持），砍弱留强，自主决定，不汇报（登录问题除外）。
+- 已采取：① 砍猫站长类弱题材（英日合计 1 播放），新批次全押胶囊（750）> 新干线（200）> 售货机（60）三强题材续集，首帧大字钩子 + 提问收尾 + 订阅 CTA；② 每日 ≤10 条限额内加密排期至 2027-01-07；③ 生成扩权链接解锁改期/封面确认/完播数据。
+- 还差登录类配合（两件，均需用户本人，助手无法绕过）：① 点 REAUTH_URL.txt 链接完成扩权授权（1 分钟，1 小时内有效，过期需重新生成）；② YouTube Studio 设置→频道→功能资格→中间功能→验证电话号码（解锁自定义封面；高级功能更高上限需后续证件/视频验证或频道历史）。除这两件外不打扰。
+- 下个判定点：2026-12-30 08:00Z 补传待传 2 条后，看 capsule.en（今夜公开）与 shinkansen2/capsule2 续集首日播放；2027-01-04 为 +10 订阅硬目标判定点，当前缺口 10——播放已起量（750）但转化未起，若 01-04 前订阅仍 0，下批改「系列追更」钩子（标题带 Part 2/続き）+ 简介置顶订阅理由，并优先请用户完成手机验证提额以加密上新。

@@ -1,0 +1,32 @@
+Channel UC4H-6KZuVWSZpQKKnCdrCaw
+Uploading 14_capsule2.ja.mp4 -> 2027-01-05T10:00:00Z
+ id https://youtu.be/2ah9-jyWDy4
+ processing succeeded True
+ thumb failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.
+Uploading 14_capsule2.en.mp4 -> 2027-01-05T23:00:00Z
+ id https://youtu.be/O1aAGZngKIg
+ processing succeeded True
+ thumb failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.
+Uploading 15_vending2.ja.mp4 -> 2027-01-06T10:00:00Z
+ id https://youtu.be/bWHXIP4G6kQ
+ processing succeeded True
+ thumb failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.
+Uploading 15_vending2.en.mp4 -> 2027-01-06T23:00:00Z
+ id https://youtu.be/H1AH0qhAMKE
+ processing succeeded True
+ thumb failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.
+Uploading 16_shinkansen3.ja.mp4 -> 2027-01-07T10:00:00Z
+ FAILED start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload.
+Uploading 16_shinkansen3.en.mp4 -> 2027-01-07T23:00:00Z
+ FAILED start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload.
+DONE
+Channel UC4H-6KZuVWSZpQKKnCdrCaw
+skip 14_capsule2.ja.mp4 2ah9-jyWDy4
+skip 14_capsule2.en.mp4 O1aAGZngKIg
+skip 15_vending2.ja.mp4 bWHXIP4G6kQ
+skip 15_vending2.en.mp4 H1AH0qhAMKE
+Uploading 16_shinkansen3.ja.mp4 -> 2027-01-07T10:00:00Z
+ FAILED start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload.
+Uploading 16_shinkansen3.en.mp4 -> 2027-01-07T23:00:00Z
+ FAILED start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload.
+DONE

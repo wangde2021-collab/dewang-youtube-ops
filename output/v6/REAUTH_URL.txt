@@ -1,0 +1,21 @@
+# V6 扩权重新授权链接（YouTube Ops）
+生成时间：2026-12-29 23:10 CST。有效期 1 小时，至 2026-12-29T16:10:44.719951+00:00（UTC）。过期后需重新运行 scripts/oauth_v6_callback.py 生成新链接，不要复用本文件里的旧链接反复点击。
+
+## 授权链接（用 wangde2021@gmail.com 登录的浏览器打开）
+https://accounts.google.com/o/oauth2/v2/auth?client_id=910631743128-64msmbf302a6gnmq1c8v25j0ojs8ct62.apps.googleusercontent.com&redirect_uri=https%3A%2F%2F9391-iz8vy1y4s48ptqgvyith2-bf718f71.sg4.manus.computer%2Foauth%2Fcallback&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyt-analytics.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.readonly&access_type=offline&prompt=consent&login_hint=wangde2021%40gmail.com&state=w-zdjkk4b83ER3RUV5lkSfVvAk0HeO_udU-4EUZa9NY&code_challenge=YvDMhWEkXpCU6cnOjv7DNQoBcwZ3I4cYll37HFDBN5w&code_challenge_method=S256
+
+## 点击步骤（约 1 分钟，登录类操作，必须本人完成）
+1. 打开上面链接，用频道所属 Google 账号 wangde2021@gmail.com 登录（若浏览器已登录该账号会直接进授权页）。
+2. 授权页会列出 4 项权限：完整管理 YouTube（youtube）、查看分析数据（yt-analytics.readonly）、上传视频（youtube.upload）、只读频道（youtube.readonly）。全部保持勾选，点「继续 / 允许」。
+3. 若出现「Google 尚未验证此应用」或测试模式警告，点「高级」→「前往 YouTube Ops（不安全）」继续（这是自有测试应用，V2 已走通过同样路径）。
+4. 回调成功页显示「扩权授权完成。请返回 Cue。」即完成。新令牌写入 token_v6.json，现有 token.json 不动，验证通过后才切换，失败不影响现有上传。
+
+## 授权后解锁的 3 件事
+1. 改期/提前发布：videos.update 不再 403，可把已排期的弱题材（猫站长类）与强题材顺序互换、把胜出续集提前发布，不必干等原排期。
+2. 自定义封面：thumbnails.set 仍受频道功能资格限制（需手机验证解锁中间功能），但扩权后先能确认是权限问题还是资格问题；封面 PNG 已逐条生成在 thumbnails/v6/。
+3. 完播/留存数据：yt-analytics.readonly 可查平均观看时长、完播率、订阅转化来源，决定下一批砍留，而不是只看播放量。
+
+## 注意
+- 本链接含一次性 state/PKCE，只能成功一次；点错或过期请回报，重新生成。
+- 授权页是 accounts.google.com 官方页面，请核对域名后再输密码。
+- 不要把链接转发给他人；链接本身不含密钥，但可被用来完成一次授权。

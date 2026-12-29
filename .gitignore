@@ -13,3 +13,11 @@ __pycache__/
 output/v3_tmp/
 output/logs/
 assets/v3/*.bak
+
+token_v6.json
+oauth_state_status_v6.json
+output/v6/OAUTH_URL_V6.txt
+output/v6_tmp/
+
+token.json.bak*
+output/v6/oauth_v6_run.log

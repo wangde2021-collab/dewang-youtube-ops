@@ -1,0 +1,114 @@
+{
+  "14_capsule2.ja.mp4": {
+    "file": "14_capsule2.ja.mp4",
+    "lang": "ja",
+    "title": "カプセルホテル1ドル？！泊まってみたい？ 🚀",
+    "desc": "テレビ、明かり、目覚まし時計まで全部入りの小さなポッドがホテルの部屋。フォローして続きも見てね。#Shorts",
+    "tags": [
+      "カプセルホテル",
+      "日本",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v6/14_capsule2.ja.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v6/14_capsule2.ja.png",
+    "publish_at_utc": "2027-01-05T10:00:00Z",
+    "requested_privacy": "private",
+    "video_id": "2ah9-jyWDy4",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-05T10:00:00Z"
+  },
+  "14_capsule2.en.mp4": {
+    "file": "14_capsule2.en.mp4",
+    "lang": "en",
+    "title": "Sleep in a $1 hotel pod?! 🚀",
+    "desc": "TV, lights and alarm clock — all inside one tiny pod. Would you sleep here? Follow for part 2. #Shorts",
+    "tags": [
+      "capsule hotel",
+      "japan",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v6/14_capsule2.en.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v6/14_capsule2.en.png",
+    "publish_at_utc": "2027-01-05T23:00:00Z",
+    "requested_privacy": "private",
+    "video_id": "O1aAGZngKIg",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-05T23:00:00Z"
+  },
+  "15_vending2.ja.mp4": {
+    "file": "15_vending2.ja.mp4",
+    "lang": "ja",
+    "title": "自販機でピザ？！🍕",
+    "desc": "日本の自販機は熱いピザも売ってます。スープ、生卵、傘まで。フォローしてね。#Shorts",
+    "tags": [
+      "自動販売機",
+      "日本",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v6/15_vending2.ja.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v6/15_vending2.ja.png",
+    "publish_at_utc": "2027-01-06T10:00:00Z",
+    "requested_privacy": "private",
+    "video_id": "bWHXIP4G6kQ",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-06T10:00:00Z"
+  },
+  "15_vending2.en.mp4": {
+    "file": "15_vending2.en.mp4",
+    "lang": "en",
+    "title": "Hot pizza from a vending machine?! 🍕",
+    "desc": "Japan's vending machines sell everything — hot pizza, soup, even umbrellas. Follow for more. #Shorts",
+    "tags": [
+      "vending machine",
+      "japan facts",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v6/15_vending2.en.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v6/15_vending2.en.png",
+    "publish_at_utc": "2027-01-06T23:00:00Z",
+    "requested_privacy": "private",
+    "video_id": "H1AH0qhAMKE",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-06T23:00:00Z"
+  },
+  "16_shinkansen3.ja.mp4": {
+    "file": "16_shinkansen3.ja.mp4",
+    "lang": "ja",
+    "title": "時速320キロでぴったり止まる？！🚅",
+    "desc": "新幹線は時計のように正確。逃しても数分で次の電車が来ます。フォローしてね。#Shorts",
+    "tags": [
+      "新幹線",
+      "日本",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v6/16_shinkansen3.ja.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v6/16_shinkansen3.ja.png",
+    "publish_at_utc": "2027-01-07T10:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  },
+  "16_shinkansen3.en.mp4": {
+    "file": "16_shinkansen3.en.mp4",
+    "lang": "en",
+    "title": "320 km/h... and NEVER late?! 🚅",
+    "desc": "Japan's bullet train runs like clockwork. Miss one? The next arrives in minutes. Follow for more. #Shorts",
+    "tags": [
+      "shinkansen",
+      "japan facts",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v6/16_shinkansen3.en.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v6/16_shinkansen3.en.png",
+    "publish_at_utc": "2027-01-07T23:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  }
+}
