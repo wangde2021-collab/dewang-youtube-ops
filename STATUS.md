@@ -1,6 +1,6 @@
 # YouTube 频道状态（de wang @dewang-w4t，0 订阅冷启动）
 
-更新：2026-12-29 23:25 CST（15:25Z）。订阅仍 0，一周 +10 目标缺口 10（判定点 2027-01-04）。API 实查：总上传 30 条（公开 8 + 定时 22）。播放：07_capsule.ja **750**（428→750 仍在加速）、06_shinkansen.ja 200、01_vending.ja 60、01_vending.en 16、03_snow.ja 6、02_cat.en 1、02_cat.ja 0、06_shinkansen.en 0。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。
+更新：2026-12-29 23:26 CST（15:26Z）。订阅仍 0，一周 +10 目标缺口 10（判定点 2027-01-04）。API 实查：总上传 30 条（公开 8 + 定时 22，其中 V6 已传 4 + 待传 2）。播放：07_capsule.ja 761（强领先）、06_shinkansen.ja 200、01_vending.ja 60、01_vending.en 16、03_snow.ja 6、02_cat.en 1、02_cat.ja 0、06_shinkansen.en 0。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。
 
 ## 本轮（V6）：胜出题材续集 + 扩权链接 + 限额诊断
 
@@ -8,6 +8,9 @@
 - **V6 新批次（强钩子续集）**：14_capsule2（$1 pod 钩子）、15_vending2（披萨自販機钩子）、16_shinkansen3（320km/h 钩子），英日共 6 条，全部过 `prepublish_check.py --confirm-visual` exit 0（报告 output/review/<clip>/，目视抽帧确认首帧大字+单语言字幕）。
 - **上传状态**：已传 4 条定时 private（14_capsule2.ja 2ah9-jyWDy4 2027-01-05T10:00Z、.en O1aAGZngKIg 01-05T23:00Z；15_vending2.ja bWHXIP4G6kQ 01-06T10:00Z、.en H1AH0qhAMKE 01-06T23:00Z，处理 succeeded，封面仍 403 频道无权限、PNG 已存 thumbnails/v6/）；待传 2 条（16_shinkansen3 英日，本地成片+封面就绪，08:00Z 重置后补传至 01-07 原排期或顺延）。台账 output/v6/UPLOAD_RESULTS_V6.json。
 - **扩权重新授权**：新链接与步骤在 output/v6/REAUTH_URL.txt（scope 含 youtube 全管理 + yt-analytics.readonly + upload + readonly），回调服务已启动、1 小时内有效（至 16:10Z），新令牌只写 token_v6.json，现有 token.json 不动。状态待用户点击（登录类配合，见下）。
+
+
+- 本轮复查（23:26）：补传 16_shinkansen3 英日仍 uploadLimitExceeded（当日 10 条上限未重置，下次 2026-12-30 08:00Z）；已重启扩权回调生成新链接（有效至 16:27Z，见 output/v6/REAUTH_URL.txt 已更新），等用户点开完成扩权；V6 已传 4 条 API 复核 private+定时一致。
 
 ## 当前发布状态（API 实查 2026-12-29T15:10Z）
 
