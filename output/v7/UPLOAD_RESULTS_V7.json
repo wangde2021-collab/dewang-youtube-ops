@@ -1,0 +1,98 @@
+{
+  "17_capsule3.ja.mp4": {
+    "file": "17_capsule3.ja.mp4",
+    "lang": "ja",
+    "title": "第3弾？！1ドルのカプセルの秘密 🚀",
+    "desc": "駐車場より小さいポッドに、ベッド・テレビ・明かり・目覚ましが全部入り。明日は「泊まる？」を大公開。\n\n👉 シリーズ第3弾。前回は1000回再生！\n👉 毎日「日本だけ？！」な発見を投稿中。フォローして第4弾も見てね。\n#Shorts #カプセルホテル #日本",
+    "tags": [
+      "カプセルホテル",
+      "日本",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v7/17_capsule3.ja.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/17_capsule3.ja.png",
+    "publish_at_utc": "2027-01-07T10:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  },
+  "17_capsule3.en.mp4": {
+    "file": "17_capsule3.en.mp4",
+    "lang": "en",
+    "title": "Part 3?! The $1 pod secret 🚀",
+    "desc": "Smaller than a parking space — bed, TV, lights and alarm clock inside. Tomorrow: would YOU sleep here?\n\n👉 Part 3 of the series. The first capsule video got 1,000 views!\n👉 A new 'Only in Japan?!' fact every day. Follow so you don't miss part 4.\n#Shorts #capsulehotel #japanfacts",
+    "tags": [
+      "capsule hotel",
+      "japan",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v7/17_capsule3.en.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/17_capsule3.en.png",
+    "publish_at_utc": "2027-01-07T23:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  },
+  "18_shinkansen4.ja.mp4": {
+    "file": "18_shinkansen4.ja.mp4",
+    "lang": "ja",
+    "title": "時速320キロで秒単位？！パート2 🚅",
+    "desc": "時速320キロでも秒単位でぴったり止まる新幹線。平均の遅延は1分未満。明日はその秘密を大公開。\n\n👉 毎日「日本だけ？！」な発見を投稿中。フォローしてパート2を見てね。\n#Shorts #新幹線 #日本",
+    "tags": [
+      "新幹線",
+      "日本",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v7/18_shinkansen4.ja.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/18_shinkansen4.ja.png",
+    "publish_at_utc": "2027-01-08T10:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  },
+  "18_shinkansen4.en.mp4": {
+    "file": "18_shinkansen4.en.mp4",
+    "lang": "en",
+    "title": "320 km/h on the SECOND?! Part 2 🚅",
+    "desc": "320 km/h and it still stops on the exact second. Average delay under one minute. Tomorrow: the secret revealed.\n\n👉 A new 'Only in Japan?!' fact every day. Follow for part 2.\n#Shorts #shinkansen #japanfacts",
+    "tags": [
+      "shinkansen",
+      "japan facts",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v7/18_shinkansen4.en.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/18_shinkansen4.en.png",
+    "publish_at_utc": "2027-01-08T23:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  },
+  "19_vending3.ja.mp4": {
+    "file": "19_vending3.ja.mp4",
+    "lang": "ja",
+    "title": "ピザ自販機？！パート2 🍕",
+    "desc": "熱いピザ、熱いスープ、生卵、傘まで売る日本の自販機。明日は一番びっくりなアイテムを大公開。\n\n👉 毎日「日本だけ？！」な発見を投稿中。フォローしてパート2を見てね。\n#Shorts #自動販売機 #日本",
+    "tags": [
+      "自動販売機",
+      "日本",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v7/19_vending3.ja.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/19_vending3.ja.png",
+    "publish_at_utc": "2027-01-09T10:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  },
+  "19_vending3.en.mp4": {
+    "file": "19_vending3.en.mp4",
+    "lang": "en",
+    "title": "Hot pizza machine?! Part 2 🍕",
+    "desc": "Hot pizza, hot soup, fresh eggs, even umbrellas. Tomorrow: the strangest vending item of all.\n\n👉 A new 'Only in Japan?!' fact every day. Follow for part 2.\n#Shorts #vendingmachine #japanfacts",
+    "tags": [
+      "vending machine",
+      "japan facts",
+      "shorts"
+    ],
+    "video_path": "/workspace/youtube-ops/output/v7/19_vending3.en.mp4",
+    "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/19_vending3.en.png",
+    "publish_at_utc": "2027-01-09T23:00:00Z",
+    "requested_privacy": "private",
+    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+  }
+}

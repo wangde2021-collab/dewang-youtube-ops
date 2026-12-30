@@ -11,13 +11,13 @@
     ],
     "video_path": "/workspace/youtube-ops/output/v6/14_capsule2.ja.mp4",
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v6/14_capsule2.ja.png",
-    "publish_at_utc": "2027-01-05T10:00:00Z",
+    "publish_at_utc": "2026-12-30T11:00:00Z",
     "requested_privacy": "private",
     "video_id": "2ah9-jyWDy4",
     "processing_status": "succeeded",
     "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
     "api_privacy": "private",
-    "api_publishAt": "2027-01-05T10:00:00Z"
+    "api_publishAt": "2026-12-30T11:00:00Z"
   },
   "14_capsule2.en.mp4": {
     "file": "14_capsule2.en.mp4",
@@ -31,13 +31,13 @@
     ],
     "video_path": "/workspace/youtube-ops/output/v6/14_capsule2.en.mp4",
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v6/14_capsule2.en.png",
-    "publish_at_utc": "2027-01-05T23:00:00Z",
+    "publish_at_utc": "2026-12-30T23:00:00Z",
     "requested_privacy": "private",
     "video_id": "O1aAGZngKIg",
     "processing_status": "succeeded",
     "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
     "api_privacy": "private",
-    "api_publishAt": "2027-01-05T23:00:00Z"
+    "api_publishAt": "2026-12-30T23:00:00Z"
   },
   "15_vending2.ja.mp4": {
     "file": "15_vending2.ja.mp4",
