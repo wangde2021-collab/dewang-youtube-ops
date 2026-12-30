@@ -13,7 +13,11 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/17_capsule3.ja.png",
     "publish_at_utc": "2027-01-07T10:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "Qqf0EvR_HwI",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-07T10:00:00Z"
   },
   "17_capsule3.en.mp4": {
     "file": "17_capsule3.en.mp4",
@@ -29,7 +33,11 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/17_capsule3.en.png",
     "publish_at_utc": "2027-01-07T23:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "Lkvecob6vmo",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-07T23:00:00Z"
   },
   "18_shinkansen4.ja.mp4": {
     "file": "18_shinkansen4.ja.mp4",
@@ -45,7 +53,11 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/18_shinkansen4.ja.png",
     "publish_at_utc": "2027-01-08T10:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "_NnHkIyi0QM",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-08T10:00:00Z"
   },
   "18_shinkansen4.en.mp4": {
     "file": "18_shinkansen4.en.mp4",
@@ -61,7 +73,11 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/18_shinkansen4.en.png",
     "publish_at_utc": "2027-01-08T23:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "pGDtIjQuUl0",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-08T23:00:00Z"
   },
   "19_vending3.ja.mp4": {
     "file": "19_vending3.ja.mp4",
@@ -77,7 +93,11 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/19_vending3.ja.png",
     "publish_at_utc": "2027-01-09T10:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "9O5c1U4Iq0g",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-09T10:00:00Z"
   },
   "19_vending3.en.mp4": {
     "file": "19_vending3.en.mp4",
@@ -93,6 +113,10 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v7/19_vending3.en.png",
     "publish_at_utc": "2027-01-09T23:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "Y4fKCra_RF0",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-09T23:00:00Z"
   }
 }

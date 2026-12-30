@@ -1,17 +1,23 @@
 # YouTube 频道状态（de wang @dewang-w4t，0 订阅冷启动）
-更新：2026-12-30 21:26 CST（13:26Z）。订阅 1，一周 +10 目标已完成 1/10，缺口 9（判定点 2027-01-04，提速中）。API 实查：总上传 30 条（公开 13 + 定时 17；noodles.ja 已到点公开）。播放：07_capsule.ja WyN7ERgGmjk 1018（强领先）、06_shinkansen.ja aiNC8MRnrHs 291、03_snow.ja K0IyNydTCAk 131、01_vending.ja IaT1vjd9ihQ 60、01_vending.en Fzz929TUZ18 17、04_karaoke.ja pBE8WxKAXY0 12、07_capsule.en Ym2_Jjkz9Ho 10、03_snow.en w4Md32Hxhx8 8、08_noodles.ja TOxB01t9zgA 4（新公开）、02_cat.en 6dw7O-6tlnQ 2、02_cat.ja Tpg22kQW3ZU 2、14_capsule2.ja 2ah9-jyWDy4 0、06_shinkansen.en UoQRWl4NYDk 0。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语。扩权 token_v6 已生效；待传 8 条（V6 2 + V7 6）仍限额锁定，下个太平洋午夜后补传。本轮静默：仅查数与回填，不生成扩权链接、不打扰用户。
-## 本轮（扩权后首轮）：转化修复 + 提前续集 + V7 系列追更
-- **扩权已生效**：token_v6.json scopes 含 youtube 全管理 + yt-analytics.readonly + youtube.readonly + youtube.upload，含 refresh_token；原 token.json 未动。Analytics API 实测 200（近28天 totals 32 播放，口径滞后；单视频明细仅返回2条旧视频，暂以 videos.statistics 为准）。
-- **封面仍 403（频道门槛，非登录权限）**：用新令牌对 2ah9-jyWDy4 试设封面仍 `forbidden: doesn't have permissions to upload and set custom video thumbnails`。需频道所有者本人在 Studio 完成手机验证（中间功能）解锁，与本次 OAuth 扩权无关。
-- **转化修复（已上线）**：1000 播放 → 0 订阅是当前最大缺口。本轮用新权限给 6 条已公开视频简介加系列追更 CTA（每日更新理由 + 下集预告）：WyN7ERgGmjk、aiNC8MRnrHs、IaT1vjd9ihQ、Fzz929TUZ18、Ym2_Jjkz9Ho、K0IyNydTCAk，全部 200 OK。频道简介 API 更新 400（snippet 受限），需 Studio 手动填写，建议文案已存本文件下方。
-- **提前最强续集**：capsule2 英日从 01-05 提前到 2026-12-30T11:00Z（ja 2ah9-jyWDy4）/ 23:00Z（en O1aAGZngKIg），简介同步加「前回1000回再生」系列钩子，API 复核 private+定时一致。
-- **限额仍锁**：01:01Z 补传 16_shinkansen3 英日、01:13Z 上传 V7 六条均 `uploadLimitExceeded`；17:26Z（已过原估 08:00Z）再试 V6 2 条仍 `uploadLimitExceeded`，说明重置口径非 08:00Z 或当日已满 10 条含失败计数，按队列等下个太平洋午夜后逐条补传：V6 2 条（16_shinkansen3 → 01-07）+ V7 6 条（17_capsule3/18_shinkansen4/19_vending3 → 01-07/08/09），共 8 条待传，台账已记 error 不假装已传。
-- **V7 新批次（系列追更）**：17_capsule3（Part 3）、18_shinkansen4（Part 2）、19_vending3（Part 2），英日共 6 条，结尾统一「明日大公開 + フォローしてね / Follow for part 2」。全部过 `prepublish_check.py --confirm-visual` exit 0（封面已压至 720×1280 <2MB，19_vending3.en 音量峰值已限幅修复；目视抽帧确认首帧大字+单语言字幕）。台账 output/v7/UPLOAD_RESULTS_V7.json。
-## 当前排期（API 实查 publishAt）
-- 今日公开：capsule2.ja 12-30T11:00Z、capsule2.en 12-30T23:00Z（原 01-05）；另有 noodles.ja/karaoke.ja 12-30T10:00Z、noodles.en 12-30T23:00Z、karaoke.en 12-31T00:00Z。
-- 后续：12-31 toilet/tower、01-01 pokemon、01-02 baggage、01-03 sushi、01-04 shinkansen2、01-06 vending2、01-07 shinkansen3（待传）+ capsule3（待传）。
+更新：2026-12-30 22:55 CST（14:55Z）。订阅 1，一周 +10 目标已完成 1/10，缺口 9（判定点 2027-01-04，日均需 +1.8）。目标口径见 STRATEGY_GOALS.md（短期 ≥10 / 中期先 100 验证系列 / 长期 1000 变现门槛+观看时长）。API 实查：总上传 40 条（公开 13 + 定时 27），视频口径总播放 1,591（频道口径 1,321 滞后）。播放：07_capsule.ja WyN7ERgGmjk 1023、06_shinkansen.ja aiNC8MRnrHs 294、03_snow.ja K0IyNydTCAk 156、01_vending.ja IaT1vjd9ihQ 60、01_vending.en Fzz929TUZ18 17、07_capsule.en Ym2_Jjkz9Ho 13、04_karaoke.ja pBE8WxKAXY0 12、03_snow.en w4Md32Hxhx8 8、08_noodles.ja TOxB01t9zgA 4、02_cat.en/ja 各 2、06_shinkansen.en UoQRWl4NYDk 0、14_capsule2.ja 2ah9-jyWDy4 0（今日公开首日）。方向：Only in Japan 冷知识 Shorts，排除代码骨骼动画与游戏录屏挑战。字幕单语言：欧美版只英语、日本版只日语，日语主攻英语小测。Analytics 28 天口径仍滞后（仅 2 条旧视频，vending.ja 完播 79.6%），以 videos.statistics 为准。
+## 本轮（2026-12-30 22:35–22:55 CST）：限额重置补传 + 强续集提前 + V8 新批 + 策略落盘
+- **补传清零（V6+V7 共 8 条）：** 太平洋午夜重置后 V6 2 条（16_shinkansen3 ja nFUdmzDALLE / en WjWoUc1Bga8）、V7 6 条（17_capsule3 Qqf0EvR_HwI/Lkvecob6vmo、18_shinkansen4 _NnHkIyi0QM/pGDtIjQuUl0、19_vending3 9O5c1U4Iq0g/Y4fKCra_RF0）全部上传成功、processing succeeded，封面仍 403（手机验证门槛）。台账 output/v6/UPLOAD_RESULTS_V6.json、output/v7/UPLOAD_RESULTS_V7.json 已更新。
+- **改期 23 条（强提前、弱后移，已回读核验）：** capsule3 → 12-31、shinkansen3 → 01-01、shinkansen4 → 01-02、vending2 → 01-03、vending3 → 01-04（判定日前全部上新）；toilet/tower/pokemon/baggage/sushi/shinkansen2 后移 01-08~01-13，karaoke.en（仅 12 播放）后移 01-14。16_shinkansen3 英日简介已升级为系列追更 CTA（HTTP 200）；capsule2 英日简介回读确认含「前回1000回再生」系列钩子。明细 output/logs/reschedule_20261230.json。
+- **V8 新批次（胜出题材续集）：** 20_capsule4（第4弾）、21_snow2（雪猿 Part 2）、22_shinkansen5（遅れない理由），英日共 6 条，原创 AI 图 assets/v8_raw/，脚本 scripts/produce_v8_batch.py。封面初检 >2MB 已压缩至 720×1280（904–1172KB）后复检；6 条全部 `prepublish_check.py --confirm-visual` exit 0（READY TO PUBLISH），目视确认日语版首帧大字钩子+单语言字幕、无黑帧。报告 output/review/<clip>/report.md。
+- **V8 上传：** capsule4 ja zaUKnQ_3_6U / en sGBRLOHkpSg 已上传定时 01-04；snow2+shinkansen5 共 4 条触及当日 10 条上限 `uploadLimitExceeded`，已如实入队（台账 output/v8/UPLOAD_RESULTS_V8.json），下个太平洋午夜后补传，排期 01-05/01-06。scripts/upload_v8_batch.py 可直接重跑（已传自动 skip）。
+- **策略文件：** STRATEGY_GOALS.md 已新建（短期/中期/长期目标、每周复盘、砍留标准、限额约束）。
+## 当前排期（API 实查 publishAt，UTC；日语 10:00Z=19:00 JST，英语 23:00Z=18:00 ET）
+- 12-30 23:00：capsule2.en、noodles.en。
+- 12-31：capsule3 ja/en。
+- 01-01：shinkansen3 ja/en。
+- 01-02：shinkansen4 ja/en。
+- 01-03：vending2 ja/en。
+- 01-04：vending3 ja/en + capsule4 ja/en（判定日）。
+- 01-05：snow2 ja/en（待补传）；01-06：shinkansen5 ja/en（待补传）。
+- 01-08~01-14：toilet、tower、pokemon、baggage、sushi、shinkansen2、karaoke.en（弱题材后移）。
 ## 登录类配合（仅此一项需用户本人）
-- YouTube Studio 设置→频道→功能资格→中间功能→验证电话号码：解锁自定义封面（当前全部封面 403）。扩权 OAuth 已完成，无需再点链接。
+- YouTube Studio 设置→频道→功能资格→中间功能→验证电话号码：解锁自定义封面（当前全部封面 403）。扩权 OAuth 已完成（token_v6.json），无需再点链接；原 token.json 保留不动。
 - 频道简介建议文案（Studio 手动填）：Only in Japan?! 🚀 毎日、日本だけの驚きを15秒で。/ A surprising Japan fact in 15 seconds, every day. カプセルホテル・新幹線・自販機…フォローして続きを見てね。
 ## 下个判定点
-- 下个太平洋午夜重置后补传 8 条（先 V6 2 条验限额恢复，再 V7 6 条）；看 capsule2 今日首日播放与订阅转化；2027-01-04 为 +10 订阅硬目标判定点，缺口 9。若届时仍低位，下批继续系列追更并加密强题材（胶囊>新干线>售货机）日更。
+- 下个太平洋午夜（2026-12-31 08:00Z 起）先补传 V8 余下 4 条验限额恢复；看 capsule2/capsule3 首日播放与订阅转化。
+- 2027-01-02 中检：订阅仍 ≤2 则加密胶囊/新干线日语日更并强化钩子；2027-01-04 为 +10 订阅硬目标判定点，当前缺口 9。

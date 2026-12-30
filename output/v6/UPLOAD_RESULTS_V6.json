@@ -93,7 +93,11 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v6/16_shinkansen3.ja.png",
     "publish_at_utc": "2027-01-07T10:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "nFUdmzDALLE",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-07T10:00:00Z"
   },
   "16_shinkansen3.en.mp4": {
     "file": "16_shinkansen3.en.mp4",
@@ -109,6 +113,10 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v6/16_shinkansen3.en.png",
     "publish_at_utc": "2027-01-07T23:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "WjWoUc1Bga8",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-07T23:00:00Z"
   }
 }
