@@ -23,7 +23,7 @@ CLIENT = ROOT / 'client_secret_web.json'
 TOKEN_OUT = ROOT / 'token_v6.json'
 URL_FILE = ROOT / 'output/v6/OAUTH_URL_V6.txt'
 STATUS_FILE = ROOT / 'oauth_state_status_v6.json'
-REDIRECT = 'https://9391-iz8vy1y4s48ptqgvyith2-bf718f71.sg4.manus.computer/oauth/callback'
+REDIRECT = 'https://9391-iz8vy1y4s48ptqgvyith2-f2e062ba.sg4.manus.computer/oauth/callback'
 SCOPES = ['https://www.googleapis.com/auth/youtube',
           'https://www.googleapis.com/auth/yt-analytics.readonly',
           'https://www.googleapis.com/auth/youtube.upload',
