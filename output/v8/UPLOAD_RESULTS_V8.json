@@ -54,7 +54,11 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v8/21_snow2.ja.png",
     "publish_at_utc": "2027-01-05T10:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "FbSxpGhbhuU",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-05T10:00:00Z"
   },
   "21_snow2.en.mp4": {
     "file": "21_snow2.en.mp4",
@@ -71,7 +75,11 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v8/21_snow2.en.png",
     "publish_at_utc": "2027-01-05T23:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "V8Gq2HxGTGc",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-05T23:00:00Z"
   },
   "22_shinkansen5.ja.mp4": {
     "file": "22_shinkansen5.ja.mp4",
@@ -87,7 +95,11 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v8/22_shinkansen5.ja.png",
     "publish_at_utc": "2027-01-06T10:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "3IKOO7Z0Jj0",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-06T10:00:00Z"
   },
   "22_shinkansen5.en.mp4": {
     "file": "22_shinkansen5.en.mp4",
@@ -103,6 +115,10 @@
     "thumbnail_path": "/workspace/youtube-ops/thumbnails/v8/22_shinkansen5.en.png",
     "publish_at_utc": "2027-01-06T23:00:00Z",
     "requested_privacy": "private",
-    "error": "start upload: uploadLimitExceeded | The user has exceeded the number of videos they may upload."
+    "video_id": "9arUBsofHrU",
+    "processing_status": "succeeded",
+    "thumbnail_status": "failed: forbidden | The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "api_privacy": "private",
+    "api_publishAt": "2027-01-06T23:00:00Z"
   }
 }
